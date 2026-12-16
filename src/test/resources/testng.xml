@@ -6,9 +6,12 @@
 	<test name="API Tests">
 
 		<classes>
-			<class name="selenium_API.tests.GetUserTest" />
 			<class name="selenium_API.tests.CreateUserTest" />
+			<class name="selenium_API.tests.CreateUserTest1" />
+			<class name="selenium_API.tests.GetUserTest" />
+			
 			<class name="selenium_API.tests.UpdateUserTest" />
+			<class name="selenium_API.tests.UpdateUserTest1" />
 		</classes>
 
 	</test>
