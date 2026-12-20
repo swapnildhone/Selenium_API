@@ -5,6 +5,11 @@
 
 	<test name="API Tests">
 
+		
+	<listeners>
+        <listener class-name="selenium_API.listeners.TestNGListener"/>
+    </listeners>
+
 		<classes>
 			<class name="selenium_API.tests.CreateUserTest" />
 			<class name="selenium_API.tests.CreateUserTest1" />
