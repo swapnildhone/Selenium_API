@@ -8,10 +8,17 @@
 		<classes>
 			<class name="selenium_API.tests.CreateUserTest" />
 			<class name="selenium_API.tests.CreateUserTest1" />
+<<<<<<< HEAD
 			<class name="selenium_API.tests.GetUserTest" />			
 			<class name="selenium_API.tests.UpdateUserTest" />
 			<class name="selenium_API.tests.UpdateUserTest1" />
 			
+=======
+			<class name="selenium_API.tests.GetUserTest" />
+			
+			<class name="selenium_API.tests.UpdateUserTest" />
+			<class name="selenium_API.tests.UpdateUserTest1" />
+>>>>>>> 21e77a2beabfd43df872b55701d97c7f07c16420
 		</classes>
 
 	</test>
